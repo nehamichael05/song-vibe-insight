@@ -16,6 +16,7 @@ import { FeatureImportanceSection } from '@/components/dashboard/FeatureImportan
 import { ClusteringSection } from '@/components/dashboard/ClusteringSection';
 import { ManualPredictorSection } from '@/components/dashboard/ManualPredictorSection';
 import { DisclaimerSection } from '@/components/dashboard/DisclaimerSection';
+import { SongSearchSection } from '@/components/dashboard/SongSearchSection';
 
 const navItems = [
   { id: 'home', label: 'Home', icon: LayoutDashboard },
