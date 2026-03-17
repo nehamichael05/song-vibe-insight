@@ -2,8 +2,9 @@ import { useState } from 'react';
 import { AnimatePresence } from 'framer-motion';
 import {
   Activity, LayoutDashboard, BarChart3, Upload, PlayCircle,
-  Database, Layers, Target, Settings2, Menu, X
+  Database, Layers, Target, Settings2, Menu, X, Sun, Moon
 } from 'lucide-react';
+import { useTheme } from '@/hooks/use-theme';
 import { HeroSection } from '@/components/dashboard/HeroSection';
 import { OverviewCards } from '@/components/dashboard/OverviewCards';
 import { DataUploadSection } from '@/components/dashboard/DataUploadSection';
@@ -32,6 +33,7 @@ const navItems = [
 const Index = () => {
   const [activeTab, setActiveTab] = useState('home');
   const [mobileOpen, setMobileOpen] = useState(false);
+  const { dark, toggle: toggleTheme } = useTheme();
 
   const navigate = (tab: string) => {
     setActiveTab(tab);
@@ -87,6 +89,9 @@ const Index = () => {
             <Menu className="w-5 h-5" />
           </button>
           <h1 className="text-sm font-semibold text-foreground capitalize">{navItems.find(n => n.id === activeTab)?.label || 'Home'}</h1>
+          <button onClick={toggleTheme} className="ml-auto p-2 rounded-lg hover:bg-secondary transition-colors" aria-label="Toggle theme">
+            {dark ? <Sun className="w-4 h-4 text-foreground" /> : <Moon className="w-4 h-4 text-foreground" />}
+          </button>
         </header>
 
         <div className="p-4 lg:p-8 max-w-7xl mx-auto">
