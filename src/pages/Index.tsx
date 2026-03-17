@@ -2,8 +2,9 @@ import { useState } from 'react';
 import { AnimatePresence } from 'framer-motion';
 import {
   Activity, LayoutDashboard, BarChart3, Upload, PlayCircle,
-  Database, Layers, Target, Settings2, Menu, X
+  Database, Layers, Target, Settings2, Menu, X, Sun, Moon
 } from 'lucide-react';
+import { useTheme } from '@/hooks/use-theme';
 import { HeroSection } from '@/components/dashboard/HeroSection';
 import { OverviewCards } from '@/components/dashboard/OverviewCards';
 import { DataUploadSection } from '@/components/dashboard/DataUploadSection';
