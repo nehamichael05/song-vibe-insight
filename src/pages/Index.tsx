@@ -14,9 +14,12 @@ import { ModelPerformanceSection } from '@/components/dashboard/ModelPerformance
 import { PredictionResultsSection } from '@/components/dashboard/PredictionResultsSection';
 import { FeatureImportanceSection } from '@/components/dashboard/FeatureImportanceSection';
 import { ClusteringSection } from '@/components/dashboard/ClusteringSection';
+import { InteractiveClusterSection } from '@/components/dashboard/InteractiveClusterSection';
 import { ManualPredictorSection } from '@/components/dashboard/ManualPredictorSection';
 import { DisclaimerSection } from '@/components/dashboard/DisclaimerSection';
 import { SongSearchSection } from '@/components/dashboard/SongSearchSection';
+import { PlaylistGeneratorSection } from '@/components/dashboard/PlaylistGeneratorSection';
+import { RealtimePredictorSection } from '@/components/dashboard/RealtimePredictorSection';
 
 const navItems = [
   { id: 'home', label: 'Home', icon: LayoutDashboard },
