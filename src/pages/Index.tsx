@@ -33,6 +33,7 @@ const navItems = [
 const Index = () => {
   const [activeTab, setActiveTab] = useState('home');
   const [mobileOpen, setMobileOpen] = useState(false);
+  const { dark, toggle: toggleTheme } = useTheme();
 
   const navigate = (tab: string) => {
     setActiveTab(tab);
