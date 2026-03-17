@@ -111,7 +111,7 @@ const Index = () => {
                 <MoodDistributionSection />
                 <ModelPerformanceSection />
                 <FeatureImportanceSection />
-                <ClusteringSection />
+                <InteractiveClusterSection />
                 <DisclaimerSection />
               </div>
             )}
