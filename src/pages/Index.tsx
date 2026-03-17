@@ -119,6 +119,7 @@ const Index = () => {
             {activeTab === 'features' && <FeatureImportanceSection key="feat" />}
             {activeTab === 'clusters' && <ClusteringSection key="clust" />}
             {activeTab === 'predictor' && <ManualPredictorSection key="predictor" />}
+            {activeTab === 'search' && <SongSearchSection key="search" />}
           </AnimatePresence>
         </div>
       </main>
