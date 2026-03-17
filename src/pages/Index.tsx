@@ -14,9 +14,12 @@ import { ModelPerformanceSection } from '@/components/dashboard/ModelPerformance
 import { PredictionResultsSection } from '@/components/dashboard/PredictionResultsSection';
 import { FeatureImportanceSection } from '@/components/dashboard/FeatureImportanceSection';
 import { ClusteringSection } from '@/components/dashboard/ClusteringSection';
+import { InteractiveClusterSection } from '@/components/dashboard/InteractiveClusterSection';
 import { ManualPredictorSection } from '@/components/dashboard/ManualPredictorSection';
 import { DisclaimerSection } from '@/components/dashboard/DisclaimerSection';
 import { SongSearchSection } from '@/components/dashboard/SongSearchSection';
+import { PlaylistGeneratorSection } from '@/components/dashboard/PlaylistGeneratorSection';
+import { RealtimePredictorSection } from '@/components/dashboard/RealtimePredictorSection';
 
 const navItems = [
   { id: 'home', label: 'Home', icon: LayoutDashboard },
@@ -29,7 +32,9 @@ const navItems = [
   { id: 'features', label: 'Features', icon: Settings2 },
   { id: 'clusters', label: 'Clustering', icon: Settings2 },
   { id: 'predictor', label: 'Predictor', icon: PlayCircle },
+  { id: 'realtime', label: 'Live Predict', icon: Activity },
   { id: 'search', label: 'Song Search', icon: Search },
+  { id: 'playlist', label: 'Playlist Gen', icon: Layers },
 ];
 
 const Index = () => {
@@ -106,7 +111,7 @@ const Index = () => {
                 <MoodDistributionSection />
                 <ModelPerformanceSection />
                 <FeatureImportanceSection />
-                <ClusteringSection />
+                <InteractiveClusterSection />
                 <DisclaimerSection />
               </div>
             )}
@@ -117,9 +122,11 @@ const Index = () => {
             {activeTab === 'performance' && <ModelPerformanceSection key="perf" />}
             {activeTab === 'predictions' && <PredictionResultsSection key="pred" />}
             {activeTab === 'features' && <FeatureImportanceSection key="feat" />}
-            {activeTab === 'clusters' && <ClusteringSection key="clust" />}
+            {activeTab === 'clusters' && <InteractiveClusterSection key="clust" />}
             {activeTab === 'predictor' && <ManualPredictorSection key="predictor" />}
+            {activeTab === 'realtime' && <RealtimePredictorSection key="realtime" />}
             {activeTab === 'search' && <SongSearchSection key="search" />}
+            {activeTab === 'playlist' && <PlaylistGeneratorSection key="playlist" />}
           </AnimatePresence>
         </div>
       </main>
