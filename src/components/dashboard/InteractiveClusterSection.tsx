@@ -112,8 +112,8 @@ export const InteractiveClusterSection = () => {
             <ResponsiveContainer width="100%" height="100%">
               <ScatterChart margin={{ top: 10, right: 10, bottom: 10, left: 10 }}>
                 <CartesianGrid strokeDasharray="3 3" stroke="hsl(var(--border))" />
-                <XAxis type="number" dataKey="x" name="PC1" domain={[bounds.xMin, bounds.xMax]} tick={{ fontSize: 11 }} label={{ value: 'Principal Component 1', position: 'bottom', fontSize: 11, fill: 'hsl(var(--muted-foreground))' }} />
-                <YAxis type="number" dataKey="y" name="PC2" domain={[bounds.yMin, bounds.yMax]} tick={{ fontSize: 11 }} label={{ value: 'PC2', angle: -90, position: 'insideLeft', fontSize: 11, fill: 'hsl(var(--muted-foreground))' }} />
+                <XAxis type="number" dataKey="x" name="PC1" domain={[bounds.xMin, bounds.xMax]} tick={{ fontSize: 11 }} tickFormatter={(v: number) => v.toFixed(1)} label={{ value: 'Principal Component 1', position: 'bottom', fontSize: 11, fill: 'hsl(var(--muted-foreground))' }} />
+                <YAxis type="number" dataKey="y" name="PC2" domain={[bounds.yMin, bounds.yMax]} tick={{ fontSize: 11 }} tickFormatter={(v: number) => v.toFixed(1)} label={{ value: 'PC2', angle: -90, position: 'insideLeft', fontSize: 11, fill: 'hsl(var(--muted-foreground))' }} />
                 <Tooltip content={<CustomTooltip />} />
                 {(activeCluster !== null ? [activeCluster] : [0, 1, 2, 3]).map(cluster => (
                   <Scatter
