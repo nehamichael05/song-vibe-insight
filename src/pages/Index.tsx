@@ -29,6 +29,7 @@ const navItems = [
   { id: 'features', label: 'Features', icon: Settings2 },
   { id: 'clusters', label: 'Clustering', icon: Settings2 },
   { id: 'predictor', label: 'Predictor', icon: PlayCircle },
+  { id: 'search', label: 'Song Search', icon: Search },
 ];
 
 const Index = () => {
