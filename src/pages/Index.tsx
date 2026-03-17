@@ -2,7 +2,7 @@ import { useState } from 'react';
 import { AnimatePresence } from 'framer-motion';
 import {
   Activity, LayoutDashboard, BarChart3, Upload, PlayCircle,
-  Database, Layers, Target, Settings2, Menu, X, Sun, Moon
+  Database, Layers, Target, Settings2, Menu, X, Sun, Moon, Search
 } from 'lucide-react';
 import { useTheme } from '@/hooks/use-theme';
 import { HeroSection } from '@/components/dashboard/HeroSection';
@@ -16,6 +16,7 @@ import { FeatureImportanceSection } from '@/components/dashboard/FeatureImportan
 import { ClusteringSection } from '@/components/dashboard/ClusteringSection';
 import { ManualPredictorSection } from '@/components/dashboard/ManualPredictorSection';
 import { DisclaimerSection } from '@/components/dashboard/DisclaimerSection';
+import { SongSearchSection } from '@/components/dashboard/SongSearchSection';
 
 const navItems = [
   { id: 'home', label: 'Home', icon: LayoutDashboard },
@@ -28,6 +29,7 @@ const navItems = [
   { id: 'features', label: 'Features', icon: Settings2 },
   { id: 'clusters', label: 'Clustering', icon: Settings2 },
   { id: 'predictor', label: 'Predictor', icon: PlayCircle },
+  { id: 'search', label: 'Song Search', icon: Search },
 ];
 
 const Index = () => {
@@ -117,6 +119,7 @@ const Index = () => {
             {activeTab === 'features' && <FeatureImportanceSection key="feat" />}
             {activeTab === 'clusters' && <ClusteringSection key="clust" />}
             {activeTab === 'predictor' && <ManualPredictorSection key="predictor" />}
+            {activeTab === 'search' && <SongSearchSection key="search" />}
           </AnimatePresence>
         </div>
       </main>

@@ -1,0 +1,4 @@
+project_id = "jlecgwldqjkeudrqyqvi"
+
+[functions.predict-song]
+verify_jwt = false
