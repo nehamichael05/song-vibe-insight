@@ -89,6 +89,9 @@ const Index = () => {
             <Menu className="w-5 h-5" />
           </button>
           <h1 className="text-sm font-semibold text-foreground capitalize">{navItems.find(n => n.id === activeTab)?.label || 'Home'}</h1>
+          <button onClick={toggleTheme} className="ml-auto p-2 rounded-lg hover:bg-secondary transition-colors" aria-label="Toggle theme">
+            {dark ? <Sun className="w-4 h-4 text-foreground" /> : <Moon className="w-4 h-4 text-foreground" />}
+          </button>
         </header>
 
         <div className="p-4 lg:p-8 max-w-7xl mx-auto">
