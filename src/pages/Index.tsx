@@ -122,9 +122,11 @@ const Index = () => {
             {activeTab === 'performance' && <ModelPerformanceSection key="perf" />}
             {activeTab === 'predictions' && <PredictionResultsSection key="pred" />}
             {activeTab === 'features' && <FeatureImportanceSection key="feat" />}
-            {activeTab === 'clusters' && <ClusteringSection key="clust" />}
+            {activeTab === 'clusters' && <InteractiveClusterSection key="clust" />}
             {activeTab === 'predictor' && <ManualPredictorSection key="predictor" />}
+            {activeTab === 'realtime' && <RealtimePredictorSection key="realtime" />}
             {activeTab === 'search' && <SongSearchSection key="search" />}
+            {activeTab === 'playlist' && <PlaylistGeneratorSection key="playlist" />}
           </AnimatePresence>
         </div>
       </main>
